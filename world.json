@@ -1,0 +1,224 @@
+{
+  "title": "Rise of the Orbkeepers",
+  "id": "rise-of-the-orbkeepers",
+  "system": "dnd5e",
+  "background": "https://assets.forge-vtt.com/66209b61bd60b94c194d43d5/Screenshot_20250122_152346_Gallery.jpg",
+  "joinTheme": "default",
+  "nextSession": "2025-03-29T14:00:00.000Z",
+  "coreVersion": "12.343",
+  "compatibility": {
+    "minimum": "12",
+    "verified": "12.343"
+  },
+  "systemVersion": "4.4.4",
+  "lastPlayed": "Sun Aug 17 2025 09:32:56 GMT+0000 (Coordinated Universal Time)",
+  "description": "<p>You play as the newly reborn Orbkeepers, appearing again after generations of being lost; the Chosen of the Highest Gods and creators of all. As the Orbkeepers are coming back to Midgard, so is an ancient enemy looming in the dark. The Void, the Ginnungap, the embodiment of non-existence is threatening to wipe out all life in the multiverse, both Good and Evil and everything in between.</p>",
+  "playtime": 15572,
+  "resetKeys": false,
+  "packs": [
+    {
+      "type": "Item",
+      "label": "DDB Backgrounds",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-backgrounds",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-backgrounds",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "Item",
+      "label": "DDB Classes",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-classes",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-classes",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "Item",
+      "label": "DDB Feats",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-feats",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-feats",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "Item",
+      "label": "DDB Items",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-items",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-items",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "Actor",
+      "label": "DDB Monsters",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-monsters",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-monsters",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "Actor",
+      "label": "DDB Vehicles",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-vehicles",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-vehicles",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "Item",
+      "label": "DDB Species",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-species",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-species",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "Item",
+      "label": "DDB Spells",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-spells",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-spells",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "RollTable",
+      "label": "DDB Tables",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-tables",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-tables",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "Item",
+      "label": "DDB Override",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-override",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-override",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "JournalEntry",
+      "label": "DDB Journals",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-journals",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-journals",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "type": "Actor",
+      "label": "DDB Summons",
+      "name": "ddb-rise-of-the-orbkeepers-ddb-summons",
+      "flags": {
+        "ddbimporter": {
+          "schema": 1
+        }
+      },
+      "path": "packs/ddb-rise-of-the-orbkeepers-ddb-summons",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      }
+    },
+    {
+      "label": "Queen Maab",
+      "type": "Actor",
+      "name": "queen-maab",
+      "path": "packs/queen-maab",
+      "system": "dnd5e",
+      "ownership": {
+        "PLAYER": "OBSERVER",
+        "ASSISTANT": "OWNER"
+      },
+      "flags": {}
+    }
+  ]
+}
